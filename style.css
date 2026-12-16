@@ -333,3 +333,5 @@ h1{font-size:clamp(2.4rem,5.6vw,4.8rem);line-height:1;margin-bottom:24px}
   .card{height:min(540px,100svh - 96px)}
 }
 @media(max-width:360px){h1{font-size:1.75rem}}
+
+@media(min-width:861px){.logos{grid-template-columns:repeat(4,1fr)}.logo-card{padding:22px}}
