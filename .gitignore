@@ -1,0 +1,9 @@
+# only the website files are published; original screenshots stay local
+*
+!.gitignore
+!index.html
+!style.css
+!script.js
+!assets/
+!assets/*.png
+!assets/*.jpg
