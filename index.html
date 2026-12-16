@@ -7,7 +7,7 @@
 <meta name="description" content="Portfolio of Ali Raza: Meta, Google and TikTok ads, lead generation and daily social media management in Lahore.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -25,30 +25,40 @@
   </nav>
 </header>
 
+<aside class="side" id="side">
+  <div class="box who"><a href="#top" class="name">Ali Raza<sup>®</sup></a><p>Ads, leads and daily social media for brands in Lahore.</p></div>
+  <div class="box nums"><div><b>37</b><span>Campaigns</span></div><div><b>7+</b><span>Brands</span></div></div>
+  <div class="box links">
+    <a href="#top">Home</a><a href="#about">About me</a><a href="#work">Brands</a><a href="#results">Results</a><a href="#services">Services</a><a href="#clients">Clients</a><a href="#contact">Contact</a>
+  </div>
+  <a class="btn" href="https://wa.me/923484850225" target="_blank" rel="noopener">WhatsApp me</a>
+</aside>
+
 <main id="top">
 
 <!-- HERO -->
 <section class="hero">
-  <div class="blob b1" data-speed="0.25"></div>
-  <div class="blob b2" data-speed="-0.18"></div>
+  <svg class="wordmark" viewBox="0 0 1000 178" aria-hidden="true"><text x="500" y="166" text-anchor="middle" textLength="990" lengthAdjust="spacingAndGlyphs">ALI RAZA</text></svg>
+  <!-- apni tasveer (background ke baghair) assets/me.png naam se rakhein, yahan khud aa jayegi -->
+  <img class="me" src="assets/me.png" alt="Ali Raza" onerror="this.remove()">
   <div class="hero-inner" id="heroInner">
     <p class="pill"><i></i> Digital Marketer · Lahore, Pakistan</p>
     <h1>
       <span class="line"><span>I turn ad budgets</span></span>
       <span class="line"><span>into <em id="rotate">real leads.</em></span></span>
     </h1>
-    <p class="lead">Performance ads on Meta, Google and TikTok, plus daily social media, for publishers, schools, tech and local businesses.</p>
     <div class="actions">
       <a href="#results" class="btn">See the numbers</a>
       <a href="#work" class="btn ghost">Explore my work</a>
     </div>
+    <p class="lead">Performance ads on Meta, Google and TikTok, plus daily social media, for publishers, schools, tech and local businesses.</p>
   </div>
   <div class="floaters" aria-hidden="true">
-    <div class="chip c1" data-speed="0.45"><b data-count="3380" data-suffix="+">0</b><small>Meta form leads</small></div>
-    <div class="chip c2" data-speed="0.7"><b data-count="24.1" data-dec="1" data-suffix="M">0</b><small>TikTok impressions</small></div>
-    <div class="chip c3" data-speed="0.3"><b data-count="4.61" data-dec="2" data-suffix="%">0</b><small>Google search CTR</small></div>
+    <div class="chip c1" data-speed="0.25"><b data-count="3380" data-suffix="+">0</b><small>Meta form leads</small></div>
+    <div class="chip c2" data-speed="0.4"><b data-count="24.1" data-dec="1" data-suffix="M">0</b><small>TikTok impressions</small></div>
+    <div class="chip c3" data-speed="0.15"><b data-count="4.61" data-dec="2" data-suffix="%">0</b><small>Google search CTR</small></div>
+    <ul class="chip tags" data-speed="0.3"><li>Meta Ads</li><li>Google Ads</li><li>TikTok Ads</li><li>Lead generation</li><li>Daily posting</li></ul>
   </div>
-  <div class="scroll-hint">Scroll<span></span></div>
 </section>
 
 <!-- MARQUEE -->
@@ -65,9 +75,23 @@
 </div>
 
 <!-- ABOUT: words light up on scroll -->
-<section class="about wrap">
+<section class="about wrap" id="about">
   <p class="kicker">About me</p>
   <p class="big" id="words">I work at Javed Publishers and Inspirer Technologies, two companies of the same group, and manage the single ad account behind all of its brands. I plan the campaigns, post every day, watch the numbers, and move budget to whatever brings leads at the lowest cost.</p>
+</section>
+
+<!-- TIMELINE: line draws itself on scroll -->
+<section class="journey wrap" id="journey">
+  <p class="kicker reveal">How I work</p>
+  <h2 class="reveal">From plan <br>to results.</h2>
+  <div class="path" id="path">
+    <svg aria-hidden="true"><path></path></svg>
+    <article class="step reveal"><b>01</b><h3>Plan</h3><p>Pick the goal for each brand: leads, clicks or reach. Then choose the audience, the cities and the daily budget.</p></article>
+    <article class="step reveal"><b>02</b><h3>Create</h3><p>Get the ad and the post ready, with a lead form, WhatsApp chat or landing link.</p></article>
+    <article class="step reveal"><b>03</b><h3>Launch</h3><p>Go live on Meta, Google or TikTok, with tracking set up.</p></article>
+    <article class="step reveal"><b>04</b><h3>Watch</h3><p>Check cost per lead and cost per click, and see which creative is pulling.</p></article>
+    <article class="step reveal"><b>05</b><h3>Improve</h3><p>Move budget to the winners, pause the weak ones, and keep the pages posting daily.</p></article>
+  </div>
 </section>
 
 <!-- HORIZONTAL SCROLL: in-house brands -->
@@ -162,7 +186,7 @@
 </section>
 
 <!-- STACKED SERVICES -->
-<section class="services wrap">
+<section class="services wrap" id="services">
   <p class="kicker reveal">What I do</p>
   <h2 class="reveal">From first post <br>to final lead.</h2>
   <div class="stack">
@@ -207,6 +231,7 @@
 </main>
 
 <dialog id="lightbox"><button aria-label="Close">✕</button><img alt=""></dialog>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
